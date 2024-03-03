@@ -1,11 +1,8 @@
-THe use of the Todo List is simple, first you Create a new Category then You can create new Entrys.
-When creating a new Entry you can Select the Category you want to but the Entry in.
+The Todo List is a easy to Use Extensions 
 
-Create Category
+It allows Users to create A list to keep track of the progress. The User can create Categorys and Entries, 
+when adding the Entries the User can then choose in witch Category the Entrie should be placed. 
 
-![No Pic found](https://imgur.com/LvusSfn)
+Is a Progress finished the User can then go and mark the Progress as finished or just delete it. 
 
-
-Adding Entries 
-
-
+The Categorys can be Collapsed so the List is not so overloaded and Entries can be resorted inside its own Category.
